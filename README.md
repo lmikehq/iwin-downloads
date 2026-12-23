@@ -1,5 +1,9 @@
-# iWin Android preview
+# iWin for Android
 
-[Download the signed APK](https://github.com/lmikehq/iwin-downloads/releases/latest/download/iWin-Android.apk) for an ARM64 Android phone. No GitHub account is required.
+[Download the latest signed APK](https://github.com/lmikehq/iwin-downloads/releases/latest/download/iWin-Android.apk)
 
-The app connects to the iWin preview server on Railway. Create a test account in the app. Paystack checkout runs in test mode.
+One APK supports 32-bit and 64-bit ARM and x86 devices running Android 7.0 or later. No GitHub account is required.
+
+Open the downloaded file from **Downloads**. If iWin is already installed, choose **Update** to keep your local journal and sign-in session. If Android reports an invalid package, download a fresh copy from the link above. Avoid uninstalling iWin while you have unsynced entries.
+
+This preview uses test-mode Paystack checkout.
